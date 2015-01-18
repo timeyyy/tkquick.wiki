@@ -14,5 +14,5 @@
 
 **Development**
 
-* [To Do & Issues](https://github.com/timeyyy/tttt/issues)
+* [To Do & Issues](https://github.com/timeyyy/tkquick/issues)
 
